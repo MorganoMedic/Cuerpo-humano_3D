@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-XJ3uq/PHvWO82f5D5i21kpFXgsmFZg3xhgf2wKWBQqY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; font-src 'self' data:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <script>
       if (window.location.pathname.endsWith("/app")) {
         window.location.replace(
@@ -17,11 +19,8 @@
       type="image/png"
       href="../app-assets/identidad/logo_cuerpo_humano.png"
     />
-    <script
-      type="module"
-      src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"
-    ></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="./vendor/model-viewer/model-viewer.min.js"></script>
+    <script src="./vendor/lucide/lucide.min.js"></script>
   </head>
   <body>
     <div class="app" id="app">
