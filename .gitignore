@@ -9,3 +9,6 @@ pnpm-debug.log*
 Thumbs.db
 dist/
 build/
+
+# Librerias vendorizadas
+!app/vendor/**/build/
